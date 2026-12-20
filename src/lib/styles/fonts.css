@@ -1,0 +1,13 @@
+@font-face {
+  font-family: Poster;
+  src: url(/fonts/Fraunces_700Bold.ttf);
+}
+@font-face {
+  font-family: DM;
+  src: url(/fonts/DMSans_400Regular.ttf);
+}
+@font-face {
+  font-family: DM;
+  font-weight: bold;
+  src: url(/fonts/DMSans_700Bold.ttf);
+}

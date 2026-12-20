@@ -1,0 +1,334 @@
+/* Keep overrides in source order, including later desktop refinements. */
+@media (max-height: 740px) and (min-width: 851px) {
+  header {
+    height: 58px;
+  }
+  footer {
+    height: 72px;
+  }
+  #details {
+    margin: 8px 0 15px;
+  }
+  .field {
+    margin: 6px 0;
+  }
+  h1 {
+    margin: 11px 0;
+  }
+  p {
+    font-size: 16px;
+    margin-bottom: 14px;
+  }
+  .primary {
+    padding: 0.65em 1em;
+  }
+}
+@media (max-width: 1020px) {
+  #rate label,
+  #plate svg {
+    display: none;
+  }
+  nav {
+    gap: 1.4vw;
+  }
+  header {
+    padding: 0 2.3vw;
+  }
+  aside {
+    left: 3vw;
+    width: 27vw;
+  }
+  .pill {
+    font-size: 13px;
+  }
+}
+@media (max-width: 850px) and (orientation: portrait) {
+  header {
+    flex-wrap: wrap;
+    height: 98px;
+    padding: 6px 4vw 0;
+    gap: 0;
+  }
+  nav {
+    order: 4;
+    width: 100%;
+    height: 42px;
+    justify-content: space-between;
+    gap: 0;
+    font-size: clamp(11px, 3.21vw, 16px);
+  }
+  #tools {
+    gap: 14px;
+  }
+  #plate {
+    padding-right: 15px;
+  }
+  main {
+    background: radial-gradient(#22554c, #082e29);
+  }
+  aside {
+    top: 2%;
+    left: 5%;
+    width: 90%;
+    transform: none;
+    max-width: none;
+  }
+  #tag {
+    display: none;
+  }
+  h1,
+  .home h1 {
+    font-size: clamp(30px, 5vh, 46px);
+    margin: 0 0 6px;
+  }
+  .home br {
+    display: none;
+  }
+  p {
+    font-size: 15px;
+    line-height: 1.28;
+    margin: 0 0 8px;
+    max-width: 100%;
+  }
+  #details {
+    margin: 0;
+    font-size: 14px;
+  }
+  .field {
+    margin: 4px 0;
+  }
+  #details .row {
+    margin: 5px 0;
+  }
+  #tap,
+  select,
+  .pill {
+    padding: 5px 9px;
+    font-size: 13px;
+  }
+  #details input {
+    height: 19px;
+  }
+  .primary {
+    position: absolute;
+    right: 0;
+    top: 0;
+    padding: 0.53em 0.72em;
+    font-size: 13px;
+  }
+  .home .primary {
+    position: static;
+    margin-top: 5px;
+  }
+  #hint {
+    left: 50%;
+    font-size: 12px;
+    bottom: 1.5%;
+  }
+  .pin {
+    font-size: 12px;
+    padding: 4px 8px;
+    gap: 4px;
+  }
+  .pin:after {
+    height: 9px;
+  }
+  footer {
+    height: 110px;
+    flex-wrap: wrap;
+    padding: 4px 5vw 10px;
+    gap: 1vw;
+  }
+  #mixer {
+    order: -1;
+    flex: 1 0 100%;
+  }
+  #caption {
+    display: none;
+  }
+  #rate {
+    max-width: 42%;
+    padding-left: 4vw;
+  }
+  .row {
+    gap: 3vw;
+  }
+  #play {
+    width: 42px;
+    height: 42px;
+  }
+}
+@media (max-height: 545px) and (orientation: landscape) {
+  header {
+    height: 42px;
+  }
+  footer {
+    height: 52px;
+  }
+  #caption,
+  #tag,
+  #hint,
+  #plate,
+  #brand svg {
+    display: none;
+  }
+  nav {
+    font-size: 13px;
+  }
+  #details {
+    margin: 4px 0;
+  }
+  #details .row,
+  .field {
+    margin: 3px 0;
+  }
+  #tap,
+  .pill,
+  select {
+    padding: 4px;
+    font-size: 12px;
+  }
+  p {
+    font-size: 13px;
+    margin: 5px 0;
+  }
+  h1 {
+    font-size: 26px;
+    margin: 6px 0;
+  }
+  .primary {
+    padding: 0.46em 0.7em;
+    font-size: 14px;
+  }
+  .home h1 {
+    font-size: 8vw;
+  }
+  #play {
+    height: 36px;
+    width: 36px;
+  }
+  aside {
+    width: 29vw;
+  }
+  #details input {
+    height: 18px;
+  }
+}
+
+main:after {
+  content: '';
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #062d29 0%, #082f2aeb 23%, #082f2a00 37%);
+  opacity: 0;
+}
+main.close:after {
+  opacity: 1;
+}
+#hint {
+  background: #082923db;
+  color: #fff1d3;
+  padding: 7px 15px;
+  border-radius: 20px;
+  bottom: 1.7%;
+}
+#glow {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
+#model {
+  filter: drop-shadow(0 22px 18px #00130e66);
+}
+#fire i {
+  box-shadow:
+    0 0 5px currentColor,
+    0 0 14px currentColor;
+}
+@media (max-width: 850px) and (orientation: portrait) {
+  main.close:after {
+    background: linear-gradient(180deg, #072e2bf7, #072e2bea 23%, transparent 44%);
+  }
+  #hint {
+    max-width: 97%;
+    font-size: 12px;
+    padding: 5px 9px;
+  }
+  .pin {
+    z-index: 1;
+  }
+}
+@media (min-width: 851px) and (max-width: 1100px) {
+  .home h1 {
+    font-size: 6.65vw;
+  }
+  #details .row {
+    gap: 3px;
+  }
+}
+
+#recinfo,
+#zoneInfo {
+  font-size: 15px;
+  color: var(--gold);
+  margin: 9px 0;
+}
+.pill:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+#glow {
+  z-index: 0;
+}
+main.close:after {
+  background: linear-gradient(90deg, #062d29 0%, #082e2afa 24%, #082e2ac7 29%, transparent 38%);
+}
+@media (max-width: 850px) and (orientation: portrait) {
+  main.close:after {
+    background: linear-gradient(180deg, #072e2b 0%, #072e2bfa 25%, #072e2bba 32%, transparent 43%);
+  }
+  #recinfo,
+  #zoneInfo {
+    font-size: 13px;
+    margin: 4px 0;
+  }
+  #details {
+    max-width: 510px;
+  }
+  #hint {
+    font-size: 12px;
+    bottom: 1%;
+  }
+}
+@media (max-height: 640px) and (orientation: landscape) {
+  #details .row,
+  .field {
+    margin: 3px 0;
+  }
+  #details select,
+  #tap,
+  .pill {
+    padding: 5px;
+  }
+  #details input {
+    height: 17px;
+  }
+  h1 {
+    margin: 5px 0;
+  }
+  #tag {
+    display: none;
+  }
+  p {
+    font-size: 14px;
+    line-height: 1.24;
+    margin-bottom: 6px;
+  }
+  #details {
+    margin-bottom: 7px;
+  }
+}
